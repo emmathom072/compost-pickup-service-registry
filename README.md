@@ -1,0 +1,1 @@
+# compost-pickup-service-registry
